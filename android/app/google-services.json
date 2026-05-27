@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "383402815790",
+    "project_id": "mytab-1e715",
+    "storage_bucket": "mytab-1e715.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:383402815790:android:a45ee7e76031db2d250abf",
+        "android_client_info": {
+          "package_name": "com.example.mytab"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "383402815790-a9pjij7f2e48n416tg6infb7eleqd6hi.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.mytab",
+            "certificate_hash": "86fd6e6305632eb8bb0e82f3910fe1e43bd201e4"
+          }
+        },
+        {
+          "client_id": "383402815790-a6onvnm4e8qp1c12lhffk6p8q6chueo6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDomlxAmJEjj7AtHE3_6Oo8IqmqgUsTpoU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "383402815790-a6onvnm4e8qp1c12lhffk6p8q6chueo6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:383402815790:android:733bdd87016d9fc7250abf",
+        "android_client_info": {
+          "package_name": "com.tabunganku.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "383402815790-a6onvnm4e8qp1c12lhffk6p8q6chueo6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDomlxAmJEjj7AtHE3_6Oo8IqmqgUsTpoU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "383402815790-a6onvnm4e8qp1c12lhffk6p8q6chueo6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
